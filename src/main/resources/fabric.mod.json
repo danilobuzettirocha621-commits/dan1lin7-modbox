@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "danilo",
+  "version": "${version}",
+  "name": "Danilo Client",
+  "description": "Viewmodel, HUD, PvP, cosmeticos e menu. Right Shift abre o menu.",
+  "authors": ["Danilo"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.danilo.client.DaniloClient"]
+  },
+  "mixins": ["danilo.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
